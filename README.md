@@ -1,3 +1,4 @@
+
 # BlogSpace – Blogging Platform
 
 BlogSpace is a modern and responsive blogging platform built with React, JavaScript, Tailwind CSS, Appwrite, and Redux Toolkit. It allows users to create, publish, edit, and explore blog posts through a clean and user-friendly interface.
@@ -40,39 +41,38 @@ Follow these instructions to set up and run BlogSpace locally.
 
 ```bash
 git clone https://github.com/Manshika-yadav/BlogSpace.git
+```
 
 ### 2. Navigate to the Project Directory
 
+```bash
 cd BlogSpace
+```
 
 ### 3. Install Dependencies
 
+```bash
 npm install
+```
 
 ### 4. Configure Environment Variables
 
 Create a `.env` file in the root directory and add the following Appwrite configuration:
 
+```env
 VITE_APPWRITE_URL=your_appwrite_endpoint
 VITE_APPWRITE_PROJECT_ID=your_project_id
 VITE_APPWRITE_DATABASE_ID=your_database_id
 VITE_APPWRITE_COLLECTION_ID=your_collection_id
 VITE_APPWRITE_BUCKET_ID=your_bucket_id
+```
 
 Replace the placeholder values with your Appwrite project configuration. Make sure the environment variable names match those used in your application.
 
 ### 5. Start the Development Server
 
+```bash
 npm run dev
+```
 
 Open the local URL provided by Vite in your browser to access BlogSpace.
-
-## Environment Variables
-
-BlogSpace uses Appwrite for backend services. The following environment variables are required to configure the application:
-
-- **VITE_APPWRITE_URL** – Appwrite endpoint URL
-- **VITE_APPWRITE_PROJECT_ID** – Appwrite project ID
-- **VITE_APPWRITE_DATABASE_ID** – Database ID
-- **VITE_APPWRITE_COLLECTION_ID** – Blog posts collection or table ID
-- **VITE_APPWRITE_BUCKET_ID** – Storage bucket ID for featured images
