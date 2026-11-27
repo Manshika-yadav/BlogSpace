@@ -1,3 +1,4 @@
+import React from "react"
 function Logo({ width = '36px' }) {
   return (
     <div className="flex items-center gap-2">
